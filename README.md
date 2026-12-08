@@ -57,3 +57,7 @@ src/main/java/br/com/treinos/
 | Herança | `Aluno`, `Exercicio` e `FichaTreino` herdam de `Entidade` |
 | Polimorfismo | método `exibir()` sobrescrito em cada model e usado em `Tela.mostrar()` |
 | Encapsulamento | atributos `private` com getters e setters nos models |
+
+## Uso de IA
+
+Este README foi escrito com o auxílio do Claude (Anthropic), que também me apoiou durante o desenvolvimento para testar algumas funcionalidades do sistema e tirar dúvidas sobre o código.
